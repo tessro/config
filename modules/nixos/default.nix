@@ -9,7 +9,7 @@
     homeManager.nixosModules.default
   ];
 
-  system.stateVersion = lib.mkDefault "26.05";
+  system.stateVersion = lib.mkDefault "26.11";
 
   # 2026.11+ default
   boot.zfs.forceImportRoot = false;
