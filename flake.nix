@@ -33,6 +33,9 @@
 
     hearth.url = "github:tessro/hearth";
     rex.url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
+    # Rex is only used on hearth. Its PAM-using login server must share the
+    # host glibc, or it cannot dlopen the system PAM modules.
+    rex.inputs.nixpkgs.follows = "nixpkgs-stable";
 
     sops-nix.url = "github:Mic92/sops-nix";
     sops-nix.inputs.nixpkgs.follows = "nixpkgs";
