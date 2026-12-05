@@ -1,6 +1,6 @@
 {
-  "version": "2.11.7",
+  "version": "2.11.9",
   "cloudflareVersion": "v0.2.4",
-  "distHash": "sha256-KvdaqiX06I1ft+p67J1ISgP512SoZ4syDzfe888ZqGI=",
-  "vendorHash": "sha256-oiGuPE4ZtqSH86KjWoCxrjaO1XCqIftxkqHgCW5tsQs="
+  "distHash": "sha256-v9VaNgkWekTPI5nt04QoyZeJRRvymK2q0o3JxygC2JA=",
+  "vendorHash": "sha256-tIK6jtak2LTadTzEx7D+BFl4BdfmJ2fVwQ2sAN8kKD4="
 }
