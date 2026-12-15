@@ -7,6 +7,10 @@
 
   tess.homebrew.includePersonal = false;
 
+  # Kandji (Instinct MDM) enforces the device name M-<serial> and resets it on
+  # check-in, so don't fight it. nh selects this config via NH_DARWIN_FLAKE instead.
+  networking.hostName = null;
+
   homebrew.masApps.MeetingBar = 1532419400;
 
   home-manager.users.tess =
@@ -16,6 +20,7 @@
 
       home.packages = [ pkgs.ssm-session-manager-plugin ];
       home.sessionVariables = {
+        NH_DARWIN_FLAKE = "${config.home.homeDirectory}/repos/config#nemesis";
         AWS_PROFILE = "prod";
         # sops on macOS otherwise looks in ~/Library/Application Support.
         SOPS_AGE_KEY_FILE = config.sops.age.keyFile;
