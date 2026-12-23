@@ -38,6 +38,7 @@ let
   personalCasks = [
     "dropbox"
     "ledger-wallet"
+    "linearmouse"
     "zoom"
   ];
 
