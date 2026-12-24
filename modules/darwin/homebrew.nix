@@ -18,6 +18,7 @@ let
 
   commonCasks = [
     "1password"
+    "antigravity"
     "claude"
     "cleanshot"
     "discord"
